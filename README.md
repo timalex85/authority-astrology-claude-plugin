@@ -2,7 +2,7 @@
 
 <img src="assets/icon.png" alt="authority-astrology icon" width="72" height="72">
 
-Your birth chart, relationships and planetary cycles, explored in Claude with Swiss Ephemeris calculations.
+Your birth chart, relationships and planetary cycles, explored in Claude.
 
 ![Authority Astrology: Birth Chart Calculator: illustrated feature overview](assets/authority-astrology-birth-chart.png)
 
@@ -24,7 +24,7 @@ Your birth chart, relationships and planetary cycles, explored in Claude with Sw
 - “What transits affect my natal chart this month?”
 - “Use my saved birth profile to calculate my next solar return.”
 
-Calculations use Swiss Ephemeris; Claude supplies any explanation or interpretation. Birth-time uncertainty is preserved. Public calculations work without an account connection. Sign in only for saved profiles and charts. Astrology is for reflection and entertainment. The visual above illustrates a public synthetic sample for 1 January 2000 at 12:00 UTC in Greenwich, not an in-app screenshot.
+Authority Astrology calculates the chart. Claude explains the results. Birth-time uncertainty is preserved. Public calculations work without an account connection. Sign in only for saved profiles and charts. Astrology is for reflection and entertainment. The visual above illustrates a public synthetic sample for 1 January 2000 at 12:00 UTC in Greenwich, not an in-app screenshot.
 
 ## Real Claude examples
 
